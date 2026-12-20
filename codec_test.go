@@ -9,11 +9,11 @@ import (
 	"github.com/moov-io/iso8583/field"
 	"github.com/moov-io/iso8583/padding"
 	"github.com/moov-io/iso8583/prefix"
-	"go.unistack.org/micro/v5/codec"
+	pb "go.unistack.org/micro-proto/v5/codec"
 )
 
 func TestFrame(t *testing.T) {
-	s := &codec.Frame{Data: []byte("test")}
+	s := &pb.Frame{Data: []byte("test")}
 
 	buf, err := NewCodec().Marshal(s)
 	if err != nil {
